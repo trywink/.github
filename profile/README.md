@@ -8,9 +8,14 @@
 </p>
 
 <p align="center">
-  <strong>Talk to your coding agent in your app.</strong><br>
-  Circle a button. Say “Make it pink and full width.”<br>
-  Get the reply right where you tapped.
+  <strong>Iterate faster without leaving your app.</strong><br>
+  Record your screen and add a voice note. <em>“Watch the button jump when I tap twice.”</em><br>
+  Your coding agent sees the exact sequence, so it can give you a more precise answer.
+</p>
+
+<p align="center">
+  Read the reply, try the fix and follow up in the same conversation.<br>
+  <strong>Fit more iterations into each session without losing context.</strong>
 </p>
 
 <p align="center">
@@ -44,7 +49,7 @@ Follow https://agents.trywink.dev
 ## Explore the code
 
 <img src="https://raw.githubusercontent.com/trywink/wink-sdk/main/docs/assets/guide.svg" width="22" alt="" align="absmiddle"> &nbsp;[**Wink SDK**](https://github.com/trywink/wink-sdk)<br>
-Send annotated screenshots, screen recordings and voice notes from your development build.
+Add screen recording, screenshot annotations, voice notes and in-app replies to your development build.
 
 <img src="https://raw.githubusercontent.com/trywink/wink-transfer/main/docs/assets/wink-transfer.svg" width="22" alt="" align="absmiddle"> &nbsp;[**Wink Transfer**](https://github.com/trywink/wink-transfer)<br>
 Compress images, audio and video in Swift, Kotlin or JavaScript. Restore them on another platform.
